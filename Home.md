@@ -34,7 +34,7 @@ El menú de inicio está estructurado con un switch-case a partir del cual se de
 El menú queda englobado en un do-while para evitar el mal funcionamiento si el jugador no selecciona una de las opciones disponibles.
 
 
-[MENU](https://github.com/aigora/twQ103_2122-survival-horror/blob/master/menuc.png)
+![MENU](https://github.com/aigora/twQ103_2122-survival-horror/blob/master/menuc.png)
 
 Entre las opciones del menú nos encontramos el inicio de sesión en el cual se llamará al fichero usuarios (usuarios.txt). Este fichero debe ser creado por dicho usuario antes de iniciar el programa por primera vez ya que de no ser así el programa no pasa a la siguiente fase. Los datos del fichero son cargados en una estructura llamada “Tjugador” compuesta por el nombre del jugador y la contraseña. De haber fichero, el programa pide al usuario sus datos guardados para posteriormente compararlos con los guardados en la estructura anteriormente mencionada. En caso de no coincidir los datos de entrada se pedirán de vuelta mediante un bucle do-while.
 
