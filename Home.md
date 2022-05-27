@@ -5,3 +5,6 @@ En la opción de iniciar sesión, el jugador introducirá sus datos de jugador u
 La segunda opción del menú es para nuevos jugadores, donde los nuevos jugadores deberán introducir un usuario que no este repetido por un antiguo jugador y su contraseña para inicio de sesión y después de este proceso, el nuevo jugador comenzará de igual manera a tomar decisiones y a responder preguntas tipo trivial con las que podrá ganar monedas.
 La última opción del menú es la de instrucciones, la cual te deriva a otro submenú creado con una función instrucciones, en el que se encuentra las instrucciones de tipo de preguntas y tipos de puntos del juego más una opción para poder salir de ese submenú.
 
+Observación: el juego se deb jugar en pantalla completa y con volumen.
+
+
