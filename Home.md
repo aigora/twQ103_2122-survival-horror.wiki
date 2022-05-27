@@ -27,8 +27,12 @@ Observación: el juego se debe jugar en pantalla completa y con volumen.
 FUNCIONES:
 
 En la realización del programa se ha hecho uso de diversas librerías como son: 
+
 stdio.h para el uso de las funciones scanf() fflush() como entrada y printf() para salida.
+
 string.h para funciones como strcmp y strcpy.
+
+locale.h para agregar el idioma español en las funciones de salida.
 
 El menú de inicio está estructurado con un switch-case a partir del cual se debe escoger entre las opciones posibles. Dichas opciones quedan guardadas en una variable llamada char opción que deberá ser introducida por el usuario.
 El menú queda englobado en un do-while para evitar el mal funcionamiento si el jugador no selecciona una de las opciones disponibles.
