@@ -50,6 +50,8 @@ Una vez registrado el usuario se ejecuta el programa del juego mediante un condi
 
 A continuación, se pide el número de jugadores y su nombre que son introducidos por teclado por el usuario.
 
+![JUGADORES](https://github.com/aigora/twQ103_2122-survival-horror/blob/master/jugc.png)
+
 Por último, la última opción finaliza el programa.
 Una vez registrado el usuario se ejecuta el programa del juego mediante un condicional if.
 A continuación, se pide el número de jugadores y su nombre que son introducidos por teclado por el usuario.
